@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Transactions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Deposit / Withdraw Money</h2>
+
+  <form id="transactionForm">
+    <select id="selectCustomer" required></select>
+    <input type="number" id="amount" placeholder="Amount" required>
+    <select id="type">
+      <option value="Deposit">Deposit</option>
+      <option value="Withdraw">Withdraw</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+
+  <h3>Transaction History</h3>
+  <table id="transactionTable"></table>
+
+  <script src="script.js"></script>
+</body>
+</html>
